@@ -1,0 +1,8 @@
+build/*
+!room.wasm
+node_modules/
+.zig-cache/
+zig-cache/
+.env*
+*.log
+
